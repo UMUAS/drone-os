@@ -1,0 +1,42 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/triangle/ardu_ws/install/sdformat_urdf/include/**",
+        "/home/triangle/ardu_ws/install/ros_gz_sim/include/**",
+        "/home/triangle/ardu_ws/install/ros_gz_bridge/include/**",
+        "/home/triangle/ardu_ws/install/ros_gz_interfaces/include/**",
+        "/home/triangle/ardu_ws/install/micro_ros_agent/include/**",
+        "/home/triangle/ardu_ws/install/ardupilot_msgs/include/**",
+        "/opt/ros/jazzy/opt/gz_sim_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_sensors_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_physics_vendor/include/**",
+        "/opt/ros/jazzy/opt/sdformat_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_gui_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_transport_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_rendering_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_plugin_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_fuel_tools_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_msgs_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_common_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_math_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_utils_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_ogre_next_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_dartsim_vendor/include/**",
+        "/opt/ros/jazzy/opt/gz_cmake_vendor/include/**",
+        "/opt/ros/jazzy/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ros2",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}

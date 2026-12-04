@@ -7,7 +7,7 @@ python pose_estimation.py --K_Matrix calibration_matrix.npy --D_Coeff distortion
 import numpy as np
 import cv2
 import sys
-from utils import ARUCO_DICT
+from scripts.aruco.utils import ARUCO_DICT
 import argparse
 import time
 
@@ -58,24 +58,13 @@ def pose_estimation(frame, detector, matrix_coefficients, distortion_coefficient
 
     return frame
 
-# def find_arucos_in_frame(frame, detector:cv2.aruco.ArucoDetector, matrix_coefficients, distortion_coefficients, marker_length=0.02):
-#     #todo
-#     gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
-#     corners, ids, _ = detector.detectMarkers(gray)
-
-#     if ids is None:
-#         return None, None
-
-#     return corners, ids
-
 if __name__ == '__main__':
 
     ap = argparse.ArgumentParser()
     ap.add_argument("-k", "--K_Matrix", required=True, help="Path to calibration matrix (numpy file)")
     ap.add_argument("-d", "--D_Coeff", required=True, help="Path to distortion coefficients (numpy file)")
-    ap.add_argument("-t", "--type", type=str, default="DICT_ARUCO_ORIGINAL", help="Type of ArUCo tag to detect")
+    ap.add_argument("-t", "--type", type=str, default="DICT_4X4_50", help="Type of ArUCo tag to detect")
     args = vars(ap.parse_args())
-
     
     if ARUCO_DICT.get(args["type"], None) is None:
         print(f"ArUCo tag type '{args['type']}' is not supported")

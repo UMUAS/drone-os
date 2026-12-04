@@ -29,7 +29,7 @@ setup(
     zip_safe=True,
     maintainer='triangle',
     maintainer_email='umiller101@gmail.com',
-    description='TODO: Package description',
+    description='Drone OS Simulation',
     license='MIT',
     extras_require={
         'test': [

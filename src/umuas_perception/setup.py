@@ -24,8 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            #'perception_node = umuas_perception.perception_node:main'
-            #'aruco_node = umuas_perception.aruco_node:main'
+            'aruco_node = umuas_perception.aruco_node:main'
         ],
     },
 )

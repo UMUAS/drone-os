@@ -3,7 +3,7 @@
 <package format="3">
   <name>umuas_simulation</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Drone OS Simulation</description>
   <maintainer email="umiller101@gmail.com">Uriel Miller</maintainer>
   <license>MIT</license>
 
@@ -12,8 +12,9 @@
   <test_depend>ament_pep257</test_depend>
   <test_depend>python3-pytest</test_depend>
 
-  <depend>ardupilot_gz_gazebo</depend>
-
+  <exec_depend>ardupilot_gz_bringup</exec_depend>
+  <exec_depend>ardupilot_gz_gazebo</exec_depend>
+  
   <export>
     <build_type>ament_python</build_type>
   </export>

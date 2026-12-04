@@ -47,10 +47,9 @@ from launch_ros.actions import Node
 
 def generate_launch_description():
     """Generate a launch description for a iris quadcopter."""
-    pkg_project_bringup = get_package_share_directory("ardupilot_gz_bringup")
-    pkg_project_gazebo = get_package_share_directory("ardupilot_gz_gazebo")
-    pkg_ros_gz_sim = get_package_share_directory("ros_gz_sim")
+    pkg_ardupilot_gz_bringup = get_package_share_directory("ardupilot_gz_bringup")
     pkg_umuas_sim = get_package_share_directory("umuas_simulation")
+    pkg_ros_gz_sim = get_package_share_directory("ros_gz_sim")
 
     # Iris.
     robot = IncludeLaunchDescription(
@@ -58,7 +57,7 @@ def generate_launch_description():
             [
                 PathJoinSubstitution(
                     [
-                        pkg_project_bringup,
+                        pkg_ardupilot_gz_bringup,
                         "launch",
                         "robots",
                         "iris.launch.py",
@@ -94,7 +93,7 @@ def generate_launch_description():
         package="rviz2",
         executable="rviz2",
         namespace=LaunchConfiguration("namespace"),
-        arguments=["-d", f'{Path(pkg_project_bringup) / "rviz" / "iris.rviz"}'],
+        arguments=["-d", f'{Path(pkg_ardupilot_gz_bringup) / "rviz" / "iris.rviz"}'],
         condition=IfCondition(LaunchConfiguration("rviz")),
         remappings=[
             ("/tf", "tf"),

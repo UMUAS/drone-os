@@ -1,3 +1,25 @@
 {
-    "python-envs.defaultEnvManager": "ms-python.python:venv"
+    "python.analysis.extraPaths": [
+        "/usr/lib/python3/dist-packages",
+        ".venv-droneos/lib/python3.12/site-packages"
+    ],
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv-droneos/bin/python",
+    "python.analysis.useLibraryCodeForTypes": true,
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python.autoComplete.extraPaths": [
+        "install/umuas_simulation/lib/python3.12/site-packages",
+        "install/umuas_perception/lib/python3.12/site-packages",
+        "install/umuas_mapping/lib/python3.12/site-packages",
+        "install/umuas_interfaces/lib/python3.12/site-packages",
+        "install/umuas_autonomy/lib/python3.12/site-packages",
+        "install/drone_bringup/lib/python3.12/site-packages",
+        "/home/triangle/ardu_ws/install/ros_gz_sim/lib/python3.12/site-packages",
+        "/home/triangle/ardu_ws/install/ros_gz_bridge/lib/python3.12/site-packages",
+        "/home/triangle/ardu_ws/install/ros_gz_interfaces/lib/python3.12/site-packages",
+        "/home/triangle/ardu_ws/install/ardupilot_dds_tests/lib/python3.12/site-packages",
+        "/home/triangle/ardu_ws/install/ardupilot_sitl/lib/python3.12/site-packages",
+        "/home/triangle/ardu_ws/install/ardupilot_msgs/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "ROS2.lastShownWelcomeVersion": "1.4.0"
 }
